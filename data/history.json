@@ -655,7 +655,7 @@
       "id": "tt35410859",
       "imdb_id": "tt35410859",
       "letterboxd_url": "https://letterboxd.com/film/fjord-2026/",
-      "poster": "https://image.tmdb.org/t/p/w500/bD6ynFDUP3PZvdIBjPi9VGhyi5a.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
       "title": "Fjord (2026)",
       "tmdb_id": 1401459,
       "year": 2026
@@ -669,6 +669,16 @@
       "title": "Flee (2021)",
       "tmdb_id": 680813,
       "year": 2021
+    },
+    {
+      "film_path": "/film/girl-2018/",
+      "id": "tt4103724",
+      "imdb_id": "tt4103724",
+      "letterboxd_url": "https://letterboxd.com/film/girl-2018/",
+      "poster": "https://image.tmdb.org/t/p/w500/bKqdggnIPeOI15VqtBZTkvh4hA9.jpg",
+      "title": "Forever My Girl (2018)",
+      "tmdb_id": 417261,
+      "year": 2018
     },
     {
       "film_path": "/film/forsaken-2026/",
@@ -699,16 +709,6 @@
       "title": "Ghost Trail (2024)",
       "tmdb_id": 1001292,
       "year": 2024
-    },
-    {
-      "film_path": "/film/girl-2018/",
-      "id": "tt8254556",
-      "imdb_id": "tt8254556",
-      "letterboxd_url": "https://letterboxd.com/film/girl-2018/",
-      "poster": "https://image.tmdb.org/t/p/w500/a6WKjZ1eHrKV8u1DYqjW4yUPuC.jpg",
-      "title": "Girl (2018)",
-      "tmdb_id": 515916,
-      "year": 2018
     },
     {
       "film_path": "/film/happy-as-lazzaro/",
@@ -845,7 +845,7 @@
       "id": "tt19719976",
       "imdb_id": "tt19719976",
       "letterboxd_url": "https://letterboxd.com/film/joyland-2022/",
-      "poster": "https://image.tmdb.org/t/p/w500/7InKwVFgvIgfwuPKd0C3R9OeoN7.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5gtlAmmuKfApkXIIvH9XlNCPHnD.jpg",
       "title": "Joyland (2022)",
       "tmdb_id": 962571,
       "year": 2022
@@ -2212,5 +2212,5 @@
     }
   ],
   "source": "https://letterboxd.com/franceinter/films/",
-  "updated_at_utc": "2026-11-23T17:15:50Z"
+  "updated_at_utc": "2026-11-27T01:34:58Z"
 }
