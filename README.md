@@ -14,7 +14,7 @@ The list is scraped on a schedule, titles are matched to IMDb ids via TMDB when 
 | Current snapshot (films) | **219** |
 | Cumulative history (unique films) | **221** |
 | New since previous run | **0** |
-| Last successful update (UTC) | **2026-12-04T09:34:27Z** |
+| Last successful update (UTC) | **2026-12-07T18:23:14Z** |
 | Manifest URL | `https://ellandeved.github.io/FRList/manifest.json` |
 <!-- FRList:status:end -->
 
