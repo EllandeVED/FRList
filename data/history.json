@@ -915,7 +915,7 @@
       "id": "tt35511966",
       "imdb_id": "tt35511966",
       "letterboxd_url": "https://letterboxd.com/film/la-bola-negra/",
-      "poster": "https://image.tmdb.org/t/p/w500/rAG97wRYka5eXXJW7qSFTMTLfVX.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
       "title": "LA BOLA NEGRA (2026)",
       "tmdb_id": 1422041,
       "year": 2026
@@ -1445,7 +1445,7 @@
       "id": "tt27714581",
       "imdb_id": "tt27714581",
       "letterboxd_url": "https://letterboxd.com/film/sentimental-value-2025/",
-      "poster": "https://image.tmdb.org/t/p/w500/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg",
       "title": "Sentimental Value (2025)",
       "tmdb_id": 1124566,
       "year": 2025
@@ -2212,5 +2212,5 @@
     }
   ],
   "source": "https://letterboxd.com/franceinter/films/",
-  "updated_at_utc": "2026-12-11T08:59:11Z"
+  "updated_at_utc": "2026-12-15T00:21:50Z"
 }
