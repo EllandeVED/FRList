@@ -25,7 +25,7 @@
       "id": "tt41593304",
       "imdb_id": "tt41593304",
       "letterboxd_url": "https://letterboxd.com/film/a-man-of-his-time/",
-      "poster": "https://image.tmdb.org/t/p/w500/4JvPjkH0OXm6K1IFcjl2kk8gerC.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/4w44Dj2rfv57S27RxXpRGTW3q7V.jpg",
       "title": "A Man of His Time (2026)",
       "tmdb_id": 1318864,
       "year": 2026
@@ -275,7 +275,7 @@
       "id": "tt28277817",
       "imdb_id": "tt28277817",
       "letterboxd_url": "https://letterboxd.com/film/bird-2024/",
-      "poster": "https://image.tmdb.org/t/p/w500/wKshd6n8EKrwbE2fLOUqC4TSG6O.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/8ZdGhXSivRnme7fLavkkiOxnW2v.jpg",
       "title": "Bird (2024)",
       "tmdb_id": 1128752,
       "year": 2024
@@ -655,7 +655,7 @@
       "id": "tt35410859",
       "imdb_id": "tt35410859",
       "letterboxd_url": "https://letterboxd.com/film/fjord-2026/",
-      "poster": "https://image.tmdb.org/t/p/w500/3YeBtM00zpUfCBqcx3ZNNeqdXuE.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/2U5VsaHRWXu2pNUzBbpJINUoUCU.jpg",
       "title": "Fjord (2026)",
       "tmdb_id": 1401459,
       "year": 2026
@@ -1515,7 +1515,7 @@
       "id": "tt28690468",
       "imdb_id": "tt28690468",
       "letterboxd_url": "https://letterboxd.com/film/sound-of-falling/",
-      "poster": "https://image.tmdb.org/t/p/w500/5hLiXAqZ3xTHExOIsxYANIswBjZ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/mv2edAI0vmheVVcv4mIVW5X8GNP.jpg",
       "title": "Sound of Falling (2025)",
       "tmdb_id": 1221061,
       "year": 2025
@@ -2212,5 +2212,5 @@
     }
   ],
   "source": "https://letterboxd.com/franceinter/films/",
-  "updated_at_utc": "2026-12-17T21:52:32Z"
+  "updated_at_utc": "2026-12-21T14:06:38Z"
 }
