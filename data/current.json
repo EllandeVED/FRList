@@ -1,6 +1,6 @@
 {
   "fetch_mode": "rss+previous",
-  "generated_at_utc": "2026-12-21T14:06:38Z",
+  "generated_at_utc": "2026-12-24T20:37:26Z",
   "movies": [
     {
       "film_path": "/film/a-complete-unknown/",
@@ -27,7 +27,7 @@
       "id": "tt41593304",
       "imdb_id": "tt41593304",
       "letterboxd_url": "https://letterboxd.com/film/a-man-of-his-time/",
-      "poster": "https://image.tmdb.org/t/p/w500/4w44Dj2rfv57S27RxXpRGTW3q7V.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/4JvPjkH0OXm6K1IFcjl2kk8gerC.jpg",
       "title": "A Man of His Time (2026)",
       "tmdb_id": 1318864,
       "year": 2026
@@ -97,7 +97,7 @@
       "id": "tt36834996",
       "imdb_id": "tt36834996",
       "letterboxd_url": "https://letterboxd.com/film/all-of-a-sudden-2026/",
-      "poster": "https://image.tmdb.org/t/p/w500/7gap2MLgtb7XvfMkwlV1VHPARIs.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/8G7NkGFbUzsdngfDTYU3tlgKkVp.jpg",
       "title": "All of a Sudden (2026)",
       "tmdb_id": 1476614,
       "year": 2026
@@ -297,7 +297,7 @@
       "id": "tt0947798",
       "imdb_id": "tt0947798",
       "letterboxd_url": "https://letterboxd.com/film/black-swan/",
-      "poster": "https://image.tmdb.org/t/p/w500/viWheBd44bouiLCHgNMvahLThqx.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/2Ghzl7DJqpds76MpjCpUbMfFT8H.jpg",
       "title": "Black Swan (2010)",
       "tmdb_id": 44214,
       "year": 2010
@@ -657,7 +657,7 @@
       "id": "tt35410859",
       "imdb_id": "tt35410859",
       "letterboxd_url": "https://letterboxd.com/film/fjord-2026/",
-      "poster": "https://image.tmdb.org/t/p/w500/2U5VsaHRWXu2pNUzBbpJINUoUCU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
       "title": "Fjord (2026)",
       "tmdb_id": 1401459,
       "year": 2026
@@ -1777,7 +1777,7 @@
       "id": "tt33455099",
       "imdb_id": "tt33455099",
       "letterboxd_url": "https://letterboxd.com/film/the-mastermind-2025/",
-      "poster": "https://image.tmdb.org/t/p/w500/oPaEQ3m4zHOzIAstgXCZZtzcHTL.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/w41wCJGcQM4Bdd0OeQ26UNi5o39.jpg",
       "title": "The Mastermind (2025)",
       "tmdb_id": 1352624,
       "year": 2025
